@@ -1,6 +1,6 @@
 ## Personal Project - MyWorkSpace
 
-This is a personal react project that included toDoList and eventScheduler. 
+This is a tiny personal react project that included toDoList and eventScheduler. 
 
 ### How to run
 
